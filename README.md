@@ -4,6 +4,12 @@
 
 AURA-KSP studies whether a multi-stream action recognizer can use fewer input streams while retaining prespecified aggregate quality. This repository contains the fixed Full-4 versus Stream-3 comparison on NTU RGB+D 120 XSet: model code, protocols, numerical results and scripts for reproducing the analysis. Companion research assets contain the four final checkpoints, aligned predictions and bootstrap draws.
 
+## Research article
+
+Issembayeva et al. [Stream Reduction in Multi-Stream Graph Convolutional Networks: A Non-Inferiority Study for Skeleton-Based Action Recognition](https://doi.org/10.3390/ai7100419). *AI* (2026).
+
+The analysis uses [release v1.0.1](https://github.com/KuznetsovKarazin/aura-ksp/releases/tag/v1.0.1) and the [archived research artifacts](https://doi.org/10.5281/zenodo.22858090).
+
 ## Method and results
 
 Both systems use the same retained checkpoints and 64 temporal positions. Full-4 combines joint, bone, joint-motion and bone-motion logits with weights `[0.3, 0.3, 0.2, 0.2]`. Stream-3 removes bone-motion and renormalizes the weights to `[0.375, 0.375, 0.25]`. Fusion uses the fixed float32 weighted sum of logits.
@@ -75,6 +81,26 @@ Affiliations and ORCID identifiers are recorded in [CITATION.cff](CITATION.cff).
 This research has been funded by the Science Committee of the Ministry of Science and Higher Education of the Republic of Kazakhstan (Grant No. AP23486538 Research and development of a system for recognizing images in video streams based on artificial intelligence).
 
 ## Citation and license
+
+<details>
+<summary>Cite the article (BibTeX)</summary>
+
+```bibtex
+@article{issembayeva2026aura,
+  author  = {Issembayeva, Aida and Kuznetsov, Oleksandr and Shaushenova, Anargul and
+             Nurpeisova, Ardak and Zhumaliyeva, Lyazzat and Ongarbayeva, Maral},
+  title   = {{Stream Reduction in Multi-Stream Graph Convolutional Networks: A Non-Inferiority
+             Study for Skeleton-Based Action Recognition}},
+  journal = {AI},
+  year    = {2026},
+  volume  = {7},
+  number  = {10},
+  pages   = {419},
+  doi     = {10.3390/ai7100419}
+}
+```
+
+</details>
 
 Cite the version used in your research: [AURA-KSP 1.0.1](https://doi.org/10.5281/zenodo.22858090). Machine-readable citation metadata are provided in [CITATION.cff](CITATION.cff).
 
